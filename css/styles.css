@@ -1,0 +1,220 @@
+.container-fliud{
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+.navbarColumn{
+    background-color: #fdf9ff;
+    min-height: 100vh;
+    width: 25%;
+}
+.navbarColumn2{
+    background-color: #ebfafa;
+    min-height: 100vh;
+    padding-top: 30px;
+    width: 75%;
+    overflow-x: hidden;
+}
+.btn{
+    border-radius: 100px;
+    border-color: blue;
+    background-color: blue;
+}
+.btn-success:hover{
+    background-color: red;
+    border-radius: 100px;
+    border-color: red;
+}
+
+.btn-danger:hover{
+    background-color: red;
+    border-radius: 100px;
+    border-color: red;
+}
+
+.container-fliud {
+    min-height: 700px;
+    max-height: none;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.logo{
+    padding-left: 60px;
+    padding-top: 50px;
+    font-size: large;
+}
+ul li a{
+    text-decoration-line: none;
+    color: black;
+}
+ul li{
+    list-style: none;
+    margin-bottom: 60px;
+    padding: 5px 5px;
+}
+ul li a:hover{
+    color: blue;
+}
+.active{
+    color: red;
+    background-color: white;
+    border-radius: 100px;
+    padding: 5px 5px;
+}
+.blockname{
+    color: blue !important;
+    font-size: large !important;
+}
+.icons-social{
+    position:fixed;
+    display: flex;
+    flex-direction: column;
+    top: 50%;
+    left: 1%;
+    z-index: 10;
+}
+.icons-social a{
+    display: block;
+    text-align: center;
+    color: white;
+    padding: 12px 10px;
+    margin-bottom: 5px;
+    pointer-events: auto;
+}
+.navbar{
+    padding-left: 30px;
+}
+
+.icons-internal{
+    position:fixed;
+    display: flex;
+    flex-direction: column;
+    top: 57%;
+    right: 1%;
+    z-index: 20;
+}
+.icons-internal a{
+    display: block;
+    text-align: center;
+    color: white;
+    margin-bottom: 5px;
+    pointer-events: auto;
+    background-color: blue;
+    text-decoration-line: none;
+    padding: 2px 2px;
+}
+.icons-internal a:hover{
+    background-color:red !important;
+}
+ol li{
+    margin-bottom: 50px;
+}
+body{
+    font-family: "Afacad Flux", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+ }
+.card{
+    height: auto;
+}
+.card:hover{
+    background-color: rgb(198, 198, 241)
+    ;
+}
+hr{
+    width: 150px;
+    border: 1px solid blue;
+    border-width: 4px;
+    border-radius: 10px;
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.card-body button{
+    margin-top: auto;
+}
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background-color: #f3f3f3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+progress {
+    width: 100%;
+    height: 100%;
+    appearance: none;
+}
+
+::-webkit-progress-bar {
+    background-color: rgb(226, 108, 108);
+    border-radius: 10px;
+}
+
+::-webkit-progress-value {
+    background-color: blue;
+    border-radius: 10px;
+}
+.modal-body, .modal-header, .modal-footer{
+    background-color: #ebfafa;
+}
+.modal-header, .modal-footer {
+    border: none; 
+}
+
+.modal-body {
+    border-top: none; 
+    border-bottom: none; 
+}
+.send{
+    background-color: rgb(71, 71, 247);
+    width: 100%;
+    border-radius: 20px;
+}
+.send:hover{
+    background-color: rgb(73, 236, 73);
+    border-radius: 20px;
+}
+.btn-close:hover{
+    background-color: red;
+
+}
+.close{
+    background-color: red;
+    border-color: red;
+}
+.close:hover{
+    background-color: blue;
+    border-color: blue;
+}
+.save{
+    background-color: green;
+    border-color: green;
+
+}
+.save:hover{
+    background-color: blue;
+    border-color: blue;
+}
+th {
+    color: blue !important;
+    font-size: large !important;
+}
+tr a{
+    color: blue !important;
+}
+tr a:hover{
+    color: red !important;
+}
+.card2{
+    height: 400px;
+}
+form {
+    width: 100%;
+    max-width: 100%;
+}
